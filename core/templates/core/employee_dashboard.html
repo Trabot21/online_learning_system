@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>STEP IT | Staff Workspace</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; margin: 0; padding: 0; }
+        .navbar { background-color: #ffffff; padding: 15px 30px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; }
+        .brand { font-size: 20px; font-weight: bold; color: #4a5568; text-decoration: none; }
+        .logout-btn { color: #e53e3e; text-decoration: none; border: 1px solid #e53e3e; padding: 5px 12px; border-radius: 4px; font-size: 14px; }
+        .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+        .hero { background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%); color: white; padding: 40px; border-radius: 12px; margin-bottom: 30px; }
+        .hero h1 { margin: 0 0 10px 0; font-size: 32px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 8px; border: 1px solid #e2e8f0; padding: 24px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; flex-direction: column; justify-content: space-between; }
+        .badge { background: #e2e8f0; color: #4a5568; padding: 4px 8px; border-radius: 12px; font-size: 12px; font-weight: bold; align-self: flex-start; margin-bottom: 15px; }
+        .card-title { margin: 0 0 10px 0; font-size: 20px; color: #2d3748; }
+        .card-text { color: #718096; font-size: 14px; margin-bottom: 20px; line-height: 1.5; }
+        .btn-staff { background-color: #4a5568; color: white; text-decoration: none; text-align: center; padding: 12px; border-radius: 6px; font-weight: bold; display: block; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="#" class="brand">🚀 STEP IT</a>
+        <div>
+            <span style="color: #718096; margin-right: 20px;">Staff Operations</span>
+            <a href="{% url 'logout' %}" class="logout-btn">Logout</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="hero">
+            <h1>Operations Console</h1>
+            <p style="margin: 0; opacity: 0.9;">Manage student enrollments, modify course pricing database rows, and update system profiles.</p>
+        </div>
+
+        <h2 style="color: #2d3748; margin-bottom: 20px;">Administrative Functions</h2>
+
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <div class="badge">System Access</div>
+                    <h3 class="card-title">Registration Operations</h3>
+                    <p class="card-text">Add new instructors, verify enrollment requests, and manage database backend architecture mappings.</p>
+                </div>
+                <a href="/admin/" class="btn-staff">Open Database Controller</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
